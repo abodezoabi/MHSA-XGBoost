@@ -3,7 +3,7 @@
 This project explores a hybrid machine learning architecture for predicting short-term stock returns using:
 
 - Cross-asset attention (market context)
-- Temporal attention (sequence modeling)
+- Multi head self attention (sequence modeling)
 - Gradient boosting (XGBoost)
 - Ensemble learning
 
@@ -22,7 +22,7 @@ The model predicts **5-day forward returns** for NVDA and converts them into tra
 ## 🏗️ Architecture
 
 <p align="center">
-  <img src="assets/architecture.svg" width="900"/>
+  <img src="assets/cross_asset_transformer_arch.svg" width="900"/>
 </p>
 
 ---
